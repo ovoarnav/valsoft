@@ -1,0 +1,8 @@
+torch
+transformers
+numpy
+safetensors
+flask
+gunicorn
+pandas
+requests

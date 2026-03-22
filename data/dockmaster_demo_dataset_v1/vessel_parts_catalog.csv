@@ -1,0 +1,87 @@
+vessel_model_key,part_id,part_name,subsystem,quantity,base_used_value,salvageable_by_default
+yamaha_242x_2020,engine_control_module,Engine Control Module,propulsion,1,2850,True
+yamaha_242x_2020,alternator,Alternator,electrical,2,340,True
+yamaha_242x_2020,starter_motor,Starter Motor,propulsion,2,310,True
+yamaha_242x_2020,raw_water_pump,Raw Water Pump,cooling,2,450,True
+yamaha_242x_2020,heat_exchanger,Heat Exchanger,cooling,2,1100,True
+yamaha_242x_2020,fuel_pump,Fuel Pump,fuel,2,330,True
+yamaha_242x_2020,electrical_panel,Electrical Panel,electrical,1,900,True
+yamaha_242x_2020,wiring_harness,Wiring Harness,electrical,1,275,True
+yamaha_242x_2020,battery_charger,Battery Charger,electrical,1,210,True
+yamaha_242x_2020,battery_bank,Battery Bank,electrical,2,390,True
+yamaha_242x_2020,bilge_pump,Bilge Pump,plumbing,2,120,True
+yamaha_242x_2020,chartplotter_mfd,Chartplotter MFD,navigation,1,1900,True
+yamaha_242x_2020,helm_display,Helm Display,navigation,1,960,True
+yamaha_242x_2020,tower_speaker_set,Tower Speaker Set,entertainment,1,740,True
+yamaha_242x_2020,ballast_pump,Ballast Pump,plumbing,2,205,True
+yamaha_242x_2020,swim_platform,Swim Platform,deck,1,780,True
+sea_ray_spx_190_2019,engine_control_module,Engine Control Module,propulsion,1,2500,True
+sea_ray_spx_190_2019,alternator,Alternator,electrical,1,330,True
+sea_ray_spx_190_2019,starter_motor,Starter Motor,propulsion,1,300,True
+sea_ray_spx_190_2019,raw_water_pump,Raw Water Pump,cooling,1,440,True
+sea_ray_spx_190_2019,heat_exchanger,Heat Exchanger,cooling,1,1050,True
+sea_ray_spx_190_2019,fuel_pump,Fuel Pump,fuel,1,325,True
+sea_ray_spx_190_2019,electrical_panel,Electrical Panel,electrical,1,880,True
+sea_ray_spx_190_2019,wiring_harness,Wiring Harness,electrical,1,260,True
+sea_ray_spx_190_2019,battery_charger,Battery Charger,electrical,1,205,True
+sea_ray_spx_190_2019,battery_bank,Battery Bank,electrical,1,380,True
+sea_ray_spx_190_2019,bilge_pump,Bilge Pump,plumbing,1,115,True
+sea_ray_spx_190_2019,steering_hydraulic_pump,Steering Hydraulic Pump,steering,1,700,True
+sea_ray_spx_190_2019,helm_steering_unit,Helm Steering Unit,steering,1,880,True
+sea_ray_spx_190_2019,vhf_radio,VHF Radio,navigation,1,230,True
+sea_ray_spx_190_2019,windshield,Windshield,deck,1,540,True
+sea_ray_spx_190_2019,seat_set,Seat Set,interior,1,620,True
+boston_whaler_230_vantage_2021,engine_control_module,Engine Control Module,propulsion,1,2950,True
+boston_whaler_230_vantage_2021,alternator,Alternator,electrical,1,350,True
+boston_whaler_230_vantage_2021,starter_motor,Starter Motor,propulsion,1,320,True
+boston_whaler_230_vantage_2021,raw_water_pump,Raw Water Pump,cooling,1,455,True
+boston_whaler_230_vantage_2021,heat_exchanger,Heat Exchanger,cooling,1,1130,True
+boston_whaler_230_vantage_2021,fuel_pump,Fuel Pump,fuel,1,340,True
+boston_whaler_230_vantage_2021,fuel_injector_rail,Fuel Injector Rail,fuel,1,420,True
+boston_whaler_230_vantage_2021,electrical_panel,Electrical Panel,electrical,1,980,True
+boston_whaler_230_vantage_2021,wiring_harness,Wiring Harness,electrical,1,280,True
+boston_whaler_230_vantage_2021,battery_charger,Battery Charger,electrical,1,225,True
+boston_whaler_230_vantage_2021,battery_bank,Battery Bank,electrical,2,410,True
+boston_whaler_230_vantage_2021,bilge_pump,Bilge Pump,plumbing,2,125,True
+boston_whaler_230_vantage_2021,chartplotter_mfd,Chartplotter MFD,navigation,1,2100,True
+boston_whaler_230_vantage_2021,helm_display,Helm Display,navigation,1,1020,True
+boston_whaler_230_vantage_2021,vhf_radio,VHF Radio,navigation,1,245,True
+boston_whaler_230_vantage_2021,windlass_motor,Windlass Motor,deck,1,510,True
+boston_whaler_230_vantage_2021,anchor_roller,Anchor Roller,deck,1,175,True
+beneteau_oceanis_30_1_2022,engine_control_module,Engine Control Module,propulsion,1,3000,True
+beneteau_oceanis_30_1_2022,alternator,Alternator,electrical,1,355,True
+beneteau_oceanis_30_1_2022,starter_motor,Starter Motor,propulsion,1,325,True
+beneteau_oceanis_30_1_2022,raw_water_pump,Raw Water Pump,cooling,1,465,True
+beneteau_oceanis_30_1_2022,heat_exchanger,Heat Exchanger,cooling,1,1150,True
+beneteau_oceanis_30_1_2022,fuel_pump,Fuel Pump,fuel,1,345,True
+beneteau_oceanis_30_1_2022,electrical_panel,Electrical Panel,electrical,1,990,True
+beneteau_oceanis_30_1_2022,wiring_harness,Wiring Harness,electrical,1,285,True
+beneteau_oceanis_30_1_2022,battery_charger,Battery Charger,electrical,1,230,True
+beneteau_oceanis_30_1_2022,battery_bank,Battery Bank,electrical,2,415,True
+beneteau_oceanis_30_1_2022,bilge_pump,Bilge Pump,plumbing,2,128,True
+beneteau_oceanis_30_1_2022,chartplotter_mfd,Chartplotter MFD,navigation,1,2150,True
+beneteau_oceanis_30_1_2022,helm_display,Helm Display,navigation,1,1040,True
+beneteau_oceanis_30_1_2022,vhf_radio,VHF Radio,navigation,1,250,True
+beneteau_oceanis_30_1_2022,windlass_motor,Windlass Motor,deck,1,525,True
+beneteau_oceanis_30_1_2022,mast_rigging_set,Mast Rigging Set,rigging,1,3900,True
+beneteau_oceanis_30_1_2022,deck_winch,Deck Winch,deck,2,640,True
+beneteau_oceanis_30_1_2022,shore_power_inlet,Shore Power Inlet,electrical,1,175,True
+beneteau_oceanis_30_1_2022,sail_drive_unit,Sail Drive Unit,propulsion,1,4700,True
+mastercraft_nxt22_2021,engine_control_module,Engine Control Module,propulsion,1,2900,True
+mastercraft_nxt22_2021,alternator,Alternator,electrical,1,345,True
+mastercraft_nxt22_2021,starter_motor,Starter Motor,propulsion,1,315,True
+mastercraft_nxt22_2021,raw_water_pump,Raw Water Pump,cooling,1,455,True
+mastercraft_nxt22_2021,heat_exchanger,Heat Exchanger,cooling,1,1110,True
+mastercraft_nxt22_2021,fuel_pump,Fuel Pump,fuel,1,335,True
+mastercraft_nxt22_2021,electrical_panel,Electrical Panel,electrical,1,950,True
+mastercraft_nxt22_2021,wiring_harness,Wiring Harness,electrical,1,275,True
+mastercraft_nxt22_2021,battery_charger,Battery Charger,electrical,1,220,True
+mastercraft_nxt22_2021,battery_bank,Battery Bank,electrical,2,405,True
+mastercraft_nxt22_2021,bilge_pump,Bilge Pump,plumbing,2,125,True
+mastercraft_nxt22_2021,chartplotter_mfd,Chartplotter MFD,navigation,1,2050,True
+mastercraft_nxt22_2021,helm_display,Helm Display,navigation,1,1000,True
+mastercraft_nxt22_2021,tower_speaker_set,Tower Speaker Set,entertainment,1,780,True
+mastercraft_nxt22_2021,ballast_pump,Ballast Pump,plumbing,3,210,True
+mastercraft_nxt22_2021,trim_tab_motor,Trim Tab Motor,controls,2,255,True
+mastercraft_nxt22_2021,trim_tab_plane,Trim Tab Plane,controls,2,185,True
+mastercraft_nxt22_2021,swim_platform,Swim Platform,deck,1,800,True

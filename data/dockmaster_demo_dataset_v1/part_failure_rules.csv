@@ -1,0 +1,19 @@
+failed_part_id,affected_part_id,effect_type,discount_pct,note,rule_confidence
+raw_water_pump,heat_exchanger,discount,0.3,Cooling failure may have reduced exchanger resale confidence,0.86
+raw_water_pump,engine_control_module,inspect,0.0,Overheat event warrants ECU inspection,0.71
+electrical_panel,wiring_harness,discount,0.4,Panel fault can propagate into main harness,0.88
+electrical_panel,battery_charger,inspect,0.0,Charging path should be tested after panel fault,0.74
+alternator,battery_bank,inspect,0.0,Alternator issue can stress batteries,0.7
+alternator,wiring_harness,inspect,0.0,Charging failure may indicate harness damage,0.66
+battery_charger,battery_bank,discount,0.25,Charger overvoltage can degrade battery resale value,0.68
+bilge_pump,battery_bank,inspect,0.0,Bilge failure raises risk of water exposure to batteries,0.77
+fuel_pump,fuel_injector_rail,inspect,0.0,Fuel delivery fault may require injector rail check,0.65
+fuel_pump,engine_control_module,inspect,0.0,Repeated fuel starvation event should trigger ECU inspection,0.52
+starter_motor,battery_bank,inspect,0.0,Starter fault may be accompanied by battery stress,0.55
+steering_hydraulic_pump,helm_steering_unit,discount,0.25,Hydraulic leak lowers helm steering unit confidence,0.82
+trim_tab_motor,trim_tab_plane,discount,0.2,Trim tab motor fault often damages associated plane,0.84
+gps_mfd_fault,helm_display,inspect,0.0,Display network should be inspected after MFD fault,0.73
+gps_mfd_fault,vhf_radio,inspect,0.0,Bridge electronics fault may affect associated marine comms,0.58
+windlass_motor,anchor_roller,discount,0.15,Windlass seizure can mark anchor roller assembly,0.61
+ecm_fault,starter_motor,inspect,0.0,ECM fault may require starting system inspection,0.54
+ecm_fault,alternator,inspect,0.0,Engine management issues can coincide with charging faults,0.49

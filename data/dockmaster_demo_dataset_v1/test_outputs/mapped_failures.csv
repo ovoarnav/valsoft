@@ -1,0 +1,6 @@
+vessel_id,slm_label,confidence,note_id,part_id,part_name,subsystem,mapping_found
+101,raw_water_pump_failure,0.94,demo_101,raw_water_pump,Raw Water Pump,cooling,True
+102,steering_hydraulic_leak,0.91,demo_102,steering_hydraulic_pump,Steering Hydraulic Pump,steering,True
+103,gps_mfd_fault,0.89,demo_103,chartplotter_mfd,Chartplotter MFD,navigation,True
+104,windlass_motor_failure,0.87,demo_104,windlass_motor,Windlass Motor,deck,True
+105,trim_tab_motor_failure,0.93,demo_105,trim_tab_motor,Trim Tab Motor,controls,True

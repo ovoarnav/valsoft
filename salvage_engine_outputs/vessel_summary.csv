@@ -1,0 +1,3 @@
+vessel_id,total_parts,salvageable_parts_count,discounted_parts_count,excluded_parts_count,inspect_parts_count,gross_parts_value,adjusted_salvage_value,salvage_retention_ratio
+101,4,4,0,0,0,2650,2650.0,1.0
+102,3,3,0,0,0,850,850.0,1.0

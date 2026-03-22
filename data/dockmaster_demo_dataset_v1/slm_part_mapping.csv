@@ -1,0 +1,13 @@
+slm_label,part_id,part_name,subsystem
+raw_water_pump_failure,raw_water_pump,Raw Water Pump,cooling
+electrical_panel_fault,electrical_panel,Electrical Panel,electrical
+alternator_failure,alternator,Alternator,electrical
+battery_charger_failure,battery_charger,Battery Charger,electrical
+bilge_pump_failure,bilge_pump,Bilge Pump,plumbing
+fuel_pump_failure,fuel_pump,Fuel Pump,fuel
+starter_motor_failure,starter_motor,Starter Motor,propulsion
+steering_hydraulic_leak,steering_hydraulic_pump,Steering Hydraulic Pump,steering
+trim_tab_motor_failure,trim_tab_motor,Trim Tab Motor,controls
+gps_mfd_fault,chartplotter_mfd,Chartplotter MFD,navigation
+ecm_fault,engine_control_module,Engine Control Module,propulsion
+windlass_motor_failure,windlass_motor,Windlass Motor,deck

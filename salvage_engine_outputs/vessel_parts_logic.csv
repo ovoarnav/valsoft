@@ -1,0 +1,8 @@
+vessel_id,vessel_model_key,make,model,year,part_id,part_name,subsystem,quantity,base_used_value,salvageable_by_default,status,discount_pct,direct_failure_flag,rule_applied,reason
+101,yamaha_242x_2020,Yamaha,242X,2020,raw_water_pump,Raw Water Pump,cooling,1,450,True,salvageable,0.0,False,,
+101,yamaha_242x_2020,Yamaha,242X,2020,heat_exchanger,Heat Exchanger,cooling,1,1100,True,salvageable,0.0,False,,
+101,yamaha_242x_2020,Yamaha,242X,2020,electrical_panel,Electrical Panel,electrical,1,800,True,salvageable,0.0,False,,
+101,yamaha_242x_2020,Yamaha,242X,2020,wiring_harness,Wiring Harness,electrical,1,300,True,salvageable,0.0,False,,
+102,sea_ray_spx_190_2019,Sea Ray,SPX 190,2019,alternator,Alternator,electrical,1,350,True,salvageable,0.0,False,,
+102,sea_ray_spx_190_2019,Sea Ray,SPX 190,2019,battery_charger,Battery Charger,electrical,1,220,True,salvageable,0.0,False,,
+102,sea_ray_spx_190_2019,Sea Ray,SPX 190,2019,wiring_harness,Wiring Harness,electrical,1,280,True,salvageable,0.0,False,,

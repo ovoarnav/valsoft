@@ -1,0 +1,139 @@
+{
+  "boats": [
+    {
+      "vessel_id": "101",
+      "display_name": "2020 Yamaha 242X",
+      "market_value": 68000,
+      "image_filename": "yamaha_242x_2020.jpg",
+      "description": "Twin-engine wake boat with strong resale demand.",
+      "damage_options": [
+        {
+          "key": "cooling_failure",
+          "label": "Cooling system breakdown",
+          "repair_cost": 24000,
+          "note_text": "raw water pump failure causing engine overheating"
+        },
+        {
+          "key": "electrical_fault",
+          "label": "Electrical panel fault",
+          "repair_cost": 11500,
+          "note_text": "electrical panel fault with intermittent helm power"
+        },
+        {
+          "key": "charger_fault",
+          "label": "Battery charger failure",
+          "repair_cost": 4200,
+          "note_text": "battery charger failure causing charging issues"
+        }
+      ]
+    },
+    {
+      "vessel_id": "102",
+      "display_name": "2019 Sea Ray SPX 190",
+      "market_value": 36500,
+      "image_filename": "sea_ray_spx_190_2019.jpg",
+      "description": "Popular bowrider with broad parts availability.",
+      "damage_options": [
+        {
+          "key": "steering_leak",
+          "label": "Hydraulic steering leak",
+          "repair_cost": 39500,
+          "note_text": "steering hydraulic leak with loss of helm pressure"
+        },
+        {
+          "key": "alternator_fault",
+          "label": "Alternator failure",
+          "repair_cost": 6500,
+          "note_text": "alternator failure with weak battery charging"
+        },
+        {
+          "key": "fuel_fault",
+          "label": "Fuel pump failure",
+          "repair_cost": 7800,
+          "note_text": "fuel pump failure causing engine starvation"
+        }
+      ]
+    },
+    {
+      "vessel_id": "103",
+      "display_name": "2021 Boston Whaler 230 Vantage",
+      "market_value": 109000,
+      "image_filename": "boston_whaler_230_vantage_2021.jpg",
+      "description": "Premium dual-console boat with valuable electronics package.",
+      "damage_options": [
+        {
+          "key": "mfd_fault",
+          "label": "Navigation display failure",
+          "repair_cost": 18400,
+          "note_text": "gps mfd fault and helm electronics instability"
+        },
+        {
+          "key": "bilge_fault",
+          "label": "Bilge pump failure",
+          "repair_cost": 8200,
+          "note_text": "bilge pump failure after water ingress alert"
+        },
+        {
+          "key": "windlass_fault",
+          "label": "Windlass motor failure",
+          "repair_cost": 7100,
+          "note_text": "windlass motor failure and anchor deployment issue"
+        }
+      ]
+    },
+    {
+      "vessel_id": "104",
+      "display_name": "2022 Beneteau Oceanis 30.1",
+      "market_value": 185000,
+      "image_filename": "beneteau_oceanis_30_1_2022.jpg",
+      "description": "Modern cruising sailboat with navigation and deck hardware salvage value.",
+      "damage_options": [
+        {
+          "key": "windlass_fault",
+          "label": "Windlass motor failure",
+          "repair_cost": 9200,
+          "note_text": "windlass motor failure with anchor retrieval jam"
+        },
+        {
+          "key": "ecm_fault",
+          "label": "Engine control module fault",
+          "repair_cost": 26800,
+          "note_text": "ecm fault causing engine management errors"
+        },
+        {
+          "key": "cooling_fault",
+          "label": "Cooling pump failure",
+          "repair_cost": 13100,
+          "note_text": "raw water pump failure causing engine overheating"
+        }
+      ]
+    },
+    {
+      "vessel_id": "105",
+      "display_name": "2021 MasterCraft NXT22",
+      "market_value": 92000,
+      "image_filename": "mastercraft_nxt22_2021.jpg",
+      "description": "Wake/surf boat with high-value helm, audio, and control components.",
+      "damage_options": [
+        {
+          "key": "trim_fault",
+          "label": "Trim tab motor failure",
+          "repair_cost": 97000,
+          "note_text": "trim tab motor failure and surf control malfunction"
+        },
+        {
+          "key": "ballast_related",
+          "label": "Bilge / ballast water issue",
+          "repair_cost": 14600,
+          "note_text": "bilge pump failure with water intrusion concern"
+        },
+        {
+          "key": "panel_fault",
+          "label": "Electrical panel fault",
+          "repair_cost": 12800,
+          "note_text": "electrical panel fault with tower electronics flickering"
+        }
+      ]
+    }
+  ]
+}

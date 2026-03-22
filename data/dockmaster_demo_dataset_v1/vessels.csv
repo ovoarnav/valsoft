@@ -1,0 +1,6 @@
+vessel_id,vessel_model_key,make,model,year,boat_market_value,description,image_filename
+101,yamaha_242x_2020,Yamaha,242X,2020,68000,Twin-engine wake boat with strong resale demand.,yamaha_242x_2020.jpg
+102,sea_ray_spx_190_2019,Sea Ray,SPX 190,2019,36500,Popular bowrider with broad parts availability.,sea_ray_spx_190_2019.jpg
+103,boston_whaler_230_vantage_2021,Boston Whaler,230 Vantage,2021,109000,Premium dual-console boat with valuable electronics package.,boston_whaler_230_vantage_2021.jpg
+104,beneteau_oceanis_30_1_2022,Beneteau,Oceanis 30.1,2022,185000,Modern cruising sailboat with navigation and deck hardware salvage value.,beneteau_oceanis_30_1_2022.jpg
+105,mastercraft_nxt22_2021,MasterCraft,NXT22,2021,92000,"Wake/surf boat with high-value helm, audio, and control components.",mastercraft_nxt22_2021.jpg

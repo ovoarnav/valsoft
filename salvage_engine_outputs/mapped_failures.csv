@@ -1,0 +1,2 @@
+vessel_id,slm_label,confidence,note_id,part_id,part_name,subsystem,mapping_found
+101,ENG_LOW_COMPRESSION,0.9727240800857544,test_001,unknown_part,unknown_part,unknown_subsystem,False

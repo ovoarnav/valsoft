@@ -1,0 +1,8 @@
+vessel_id,vessel_model_key,make,model,year,part_id,part_name,subsystem,quantity,base_used_value,salvageable_by_default,status,discount_pct,direct_failure_flag,rule_applied,reason,used_value_low,used_value_mid,used_value_high,sell_probability,days_to_sell_estimate,market_reference_value,effective_base_value,gross_part_value,adjusted_part_value
+101,yamaha_242x_2020,Yamaha,242X,2020,raw_water_pump,Raw Water Pump,cooling,1,450,True,salvageable,0.0,False,,,300,425,500,0.72,18,425,450,450,450.0
+101,yamaha_242x_2020,Yamaha,242X,2020,heat_exchanger,Heat Exchanger,cooling,1,1100,True,salvageable,0.0,False,,,800,1050,1200,0.6,40,1050,1100,1100,1100.0
+101,yamaha_242x_2020,Yamaha,242X,2020,electrical_panel,Electrical Panel,electrical,1,800,True,salvageable,0.0,False,,,500,760,900,0.58,35,760,800,800,800.0
+101,yamaha_242x_2020,Yamaha,242X,2020,wiring_harness,Wiring Harness,electrical,1,300,True,salvageable,0.0,False,,,150,250,320,0.45,55,250,300,300,300.0
+102,sea_ray_spx_190_2019,Sea Ray,SPX 190,2019,alternator,Alternator,electrical,1,350,True,salvageable,0.0,False,,,200,320,400,0.69,21,320,350,350,350.0
+102,sea_ray_spx_190_2019,Sea Ray,SPX 190,2019,battery_charger,Battery Charger,electrical,1,220,True,salvageable,0.0,False,,,120,190,240,0.4,60,190,220,220,220.0
+102,sea_ray_spx_190_2019,Sea Ray,SPX 190,2019,wiring_harness,Wiring Harness,electrical,1,280,True,salvageable,0.0,False,,,150,250,320,0.45,55,250,280,280,280.0
